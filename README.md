@@ -6,6 +6,7 @@ Source of [wiki.aventuros.fr](https://wiki.aventuros.fr/). Pages are Markdown fi
 
 - Add a `.md` file under `docs/`. The folder structure becomes the navigation, and `docs/foo/bar.md` is served at `/foo/bar/`.
 - Link to other pages by their file path (`[texte](../foo/bar.md)`), not by URL: the build checks that every link and anchor exists.
+- Type ordinary spaces around French punctuation (`texte : suite`, `« cité »`). The local [`aventuros_typography`](extensions/aventuros_typography.py) extension turns them into no-break spaces when building, outside code.
 - Admonitions (`!!! note`), collapsible blocks (`??? warning`), tables and fenced code are available. See [`docs/exemple/page.md`](docs/exemple/page.md).
 
 ## Previewing locally

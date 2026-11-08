@@ -58,3 +58,5 @@ toc.permalink = true
 pymdownx.details = {}
 pymdownx.highlight.pygments_lang_class = true
 pymdownx.superfences = {}
+# Local extension from extensions/, installed by requirements.txt
+aventuros_typography = {}
