@@ -17,6 +17,8 @@ nav = [
   ] },
   { "Launcher" = [
     "launcher/aide-install.md",
+    "launcher/comptes.md",
+    "launcher/depannage.md",
   ] },
 ]
 

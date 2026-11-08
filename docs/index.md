@@ -7,7 +7,9 @@ description: Bienvenue sur le wiki d'Aventuros. Vous pourrez trouver ici des inf
 !!! info "Wiki en cours de création"
     Le wiki est actuellement en cours de rédaction, mais vous pouvez déjà consulter les pages suivantes.
 
-- [Aide à l'installation du launcher](launcher/aide-install.md)
+- [Installer et lancer le jeu](launcher/aide-install.md)
+- [Les comptes du launcher](launcher/comptes.md)
+- [Dépannage du launcher](launcher/depannage.md)
 - [Les minerais](en-jeu/minerais.md)
 - [Les items spéciaux](en-jeu/items.md)
 - [Les commandes](en-jeu/commandes.md)
