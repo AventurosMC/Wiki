@@ -15,7 +15,6 @@ Voici la liste des commandes accessibles aux joueurs sur Aventuros.
 | `/hub` | Vous téléporte au lobby de sélection entre les serveurs Faction et Mini-Jeux. |
 | `/lobby` | Vous téléporte au lobby du serveur sur lequel vous êtes connecté. |
 | `/msg <joueur> <message>` | Permet d'envoyer un message privé à un joueur (ne fonctionne pas inter-serveur). |
-| `/changepw [nouveau mot de passe]` | Pour les joueurs qui se connectent avec un compte crack, permet de changer le mot de passe que vous avez à taper lors de la connexion au serveur. Si aucun mot de passe n'est entré après la commande, le serveur vous demandera de l'entrer directement dans le chat ensuite. |
 | `/report <joueur> <raison>` | Permet de signaler un joueur au staff. |
 
 ## Sur le serveur Faction
